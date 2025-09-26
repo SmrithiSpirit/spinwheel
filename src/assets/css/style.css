@@ -1,0 +1,12 @@
+.custom-input {
+  border: 2px solid #ff9800;
+  padding: 10px;
+  border-radius: 8px;
+  outline: none;
+  margin-right : 10px;
+}
+
+.custom-input:focus {
+  border-color: #f50057;
+  box-shadow: 0 0 5px rgba(245, 0, 87, 0.6);
+}

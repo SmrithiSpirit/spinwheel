@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>spin-wheel</title>
+  </head>
+  <body>
+    <div id="root" style="margin-left: 25%;"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+  <title>Spin Wheel</title>
+</head>
+<body>
+
+<h2>Spin the Wheel!</h2>
+<button id="spinButton">Spin</button>
+     <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+<script>
+  // Example function to determine prize
+  function spinWheel() {
+    const prizes = ["10% Discount", "Free Shipping", "Try Again", "50% Discount"];
+    const randomIndex = Math.floor(Math.random() * prizes.length);
+    return prizes[randomIndex];
+  }
+
+  document.getElementById("spinButton").addEventListener("click", async () => {
+    const prize = spinWheel();
+    const username = prompt("Enter your name:");
+    const email = prompt("Enter your email:");
+
+    // Send data to backend
+    const response = await fetch("http://localhost:3000/spin", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({ username, email, prize })
+    });
+
+    const data = await response.json();
+    alert(`You won: ${prize}! Data saved with id: ${data.id}`);
+  });
+</script>
+
+</body>
+</html> -->
